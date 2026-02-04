@@ -43,21 +43,21 @@ export default function Hero() {
           {/* SOCIAL LINKS */}
           <div className="hero-socials">
             <a
-              href="https://linkedin.com/in/yourusername"
+              href="https://www.linkedin.com/in/sadha-shivam-pendem-764358372/"
               target="_blank"
               rel="noreferrer"
             >
               <FaLinkedin />
             </a>
             <a
-              href="https://github.com/yourusername"
+              href="https://github.com/sadhashivamp"
               target="_blank"
               rel="noreferrer"
             >
               <FaGithub />
             </a>
             <a
-              href="https://twitter.com/yourusername"
+              href="https://twitter.com/sadhashivamp"
               target="_blank"
               rel="noreferrer"
             >
