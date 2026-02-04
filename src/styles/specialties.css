@@ -1,0 +1,115 @@
+.specialties {
+  padding: 100px 60px;
+  background: #0b0b0f;
+  color: #fff;
+  text-align: center;
+}
+
+.section-tag {
+  letter-spacing: 2px;
+  color: #888;
+  font-size: 12px;
+}
+
+.specialties h2 {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.specialties h2 span {
+  color: #4f7cff;
+}
+
+.section-desc {
+  max-width: 600px;
+  margin: 0 auto 60px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.specialties-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.specialty-card {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 16px;
+  padding: 40px 25px;
+  transition: 0.3s;
+  backdrop-filter: blur(8px);
+}
+
+.specialty-card:hover {
+  transform: translateY(-10px);
+  border: 1px solid #4f7cff;
+}
+
+.specialty-card .icon {
+  font-size: 32px;
+  color: #4f7cff;
+  margin-bottom: 15px;
+}
+
+.specialty-card h3 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.specialty-card p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* ===================== */
+/* ===== TABLET ======= */
+/* ===================== */
+@media (max-width: 900px) {
+  .specialties {
+    padding: 70px 30px;
+  }
+
+  .specialties h2 {
+    font-size: 28px;
+  }
+
+  .section-desc {
+    margin-bottom: 40px;
+    font-size: 13px;
+  }
+
+  .specialties-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .specialty-card {
+    padding: 30px 20px;
+  }
+}
+
+/* ===================== */
+/* ===== MOBILE ======= */
+/* ===================== */
+@media (max-width: 480px) {
+  .specialties {
+    padding: 60px 15px;
+  }
+
+  .specialties h2 {
+    font-size: 24px;
+  }
+
+  .specialty-card .icon {
+    font-size: 26px;
+  }
+
+  .specialty-card h3 {
+    font-size: 16px;
+  }
+
+  .specialty-card p {
+    font-size: 13px;
+  }
+}

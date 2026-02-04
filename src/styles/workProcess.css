@@ -1,0 +1,86 @@
+.work-process {
+  padding: 100px 60px;
+  background: #020207;
+  color: #fff;
+  text-align: center;
+}
+
+.work-process h2 {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.work-process h2 span {
+  color: #4f7cff;
+}
+
+.process-grid {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.process-card {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 16px;
+  padding: 40px 25px;
+  transition: 0.3s;
+  backdrop-filter: blur(8px);
+}
+
+.process-card:hover {
+  transform: translateY(-10px);
+  border: 1px solid #4f7cff;
+}
+
+.process-card .icon {
+  font-size: 28px;
+  color: #4f7cff;
+  margin-bottom: 15px;
+}
+
+.process-card h3 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.process-card p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .work-process {
+    padding: 70px 30px;
+  }
+
+  .work-process h2 {
+    font-size: 28px;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .work-process {
+    padding: 60px 15px;
+  }
+
+  .work-process h2 {
+    font-size: 24px;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-card {
+    padding: 30px 20px;
+  }
+}
