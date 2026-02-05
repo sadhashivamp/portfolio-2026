@@ -1,13 +1,13 @@
 .specialties {
   padding: 100px 60px;
-  background: #0b0b0f;
-  color: #fff;
+  background: var(--bg-main);
+  color: var(--text-main);
   text-align: center;
 }
 
 .section-tag {
   letter-spacing: 2px;
-  color: #888;
+  color: var(--text-muted);
   font-size: 12px;
 }
 
@@ -17,13 +17,13 @@
 }
 
 .specialties h2 span {
-  color: #4f7cff;
+  color: var(--accent);
 }
 
 .section-desc {
   max-width: 600px;
   margin: 0 auto 60px;
-  color: #aaa;
+  color: var(--text-muted);
   font-size: 14px;
 }
 
@@ -34,7 +34,7 @@
 }
 
 .specialty-card {
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--card-bg);
   border-radius: 16px;
   padding: 40px 25px;
   transition: 0.3s;
@@ -43,23 +43,24 @@
 
 .specialty-card:hover {
   transform: translateY(-10px);
-  border: 1px solid #4f7cff;
+  border: 1px solid var(--accent);
 }
 
 .specialty-card .icon {
   font-size: 32px;
-  color: #4f7cff;
+  color: var(--accent);
   margin-bottom: 15px;
 }
 
 .specialty-card h3 {
   margin: 10px 0;
   font-size: 18px;
+  color: var(--text-main);
 }
 
 .specialty-card p {
   font-size: 14px;
-  color: #aaa;
+  color: var(--text-muted);
 }
 
 /* ===================== */

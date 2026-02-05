@@ -1,13 +1,41 @@
+/* RESET */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* ========================= */
+/* ===== THEME COLORS ===== */
+/* ========================= */
+
+/* DARK THEME (default) */
+:root {
+  --bg-main: #05050c;
+  --text-main: #ffffff;
+  --text-muted: #b5b5d3;
+  --card-bg: rgba(255, 255, 255, 0.04);
+  --accent: #7aa7ff;
+}
+
+/* LIGHT THEME */
+body[data-theme="light"] {
+  --bg-main: #f5f6fa;
+  --text-main: #111111;
+  --text-muted: #555555;
+  --card-bg: #ffffff;
+  --accent: #4f7cff;
+}
+
+/* ========================= */
+/* ===== GLOBAL STYLES ===== */
+/* ========================= */
+
 body {
   font-family: 'Inter', sans-serif;
-  background: #05050c;
-  color: white;
+  background: var(--bg-main);
+  color: var(--text-main);
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
 /* Typography */
@@ -15,19 +43,28 @@ h1 {
   font-size: 3.5rem;
   font-weight: 800;
   line-height: 1.2;
+  color: var(--text-main);
 }
 
 h2 {
   font-size: 1.5rem;
   font-weight: 600;
+  color: var(--text-main);
 }
 
 p {
   font-size: 1rem;
   line-height: 1.7;
-  color: #b5b5d3;
+  color: var(--text-muted);
 }
 
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Responsive typography */
 @media (max-width: 768px) {
   h1 { font-size: 2.2rem; }
   h2 { font-size: 1.2rem; }

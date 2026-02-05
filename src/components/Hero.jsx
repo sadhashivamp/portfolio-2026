@@ -9,7 +9,6 @@ function getExperience(startDate) {
   let years = now.getFullYear() - start.getFullYear();
   let months = now.getMonth() - start.getMonth();
 
-  // Month should change only after joining day (18th)
   if (now.getDate() < start.getDate()) {
     months--;
   }
@@ -31,13 +30,11 @@ export default function Hero() {
 
       <div className="hero-card">
         <div className="hero-text">
-          <h2>Software Engineer | React.js | Next.js | TypeScript</h2>
+          <h2>Software Engineer</h2>
           <h1>Sadha Shivam</h1>
 
           <p>
-            Frontend Engineer with {experience} years of experience building
-            scalable web applications and enterprise dashboards using React,
-            Next.js and TypeScript.
+            Frontend Developer with {experience} years of experience in building scalable web applications and enterprise-grade dashboards using React, Next.js, and TypeScript, with a strong focus on performance and user experience.
           </p>
 
           {/* SOCIAL LINKS */}
@@ -67,14 +64,9 @@ export default function Hero() {
 
           {/* BUTTONS */}
           <div className="hero-buttons">
-            <a
-              href="/MyResume.pdf"
-              download
-              className="primary"
-            >
+            <a href="/MyResume.pdf" download className="primary">
               Download Resume
             </a>
-
             <a href="#projects" className="secondary">
               View Projects
             </a>
